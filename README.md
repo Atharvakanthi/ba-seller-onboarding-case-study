@@ -6,6 +6,16 @@ All company names, stakeholders, forms, data, and figures in this repository are
 
 ---
 
+## At a glance
+
+**Question:** why does seller and developer onboarding at a property marketplace lose time and data quality, and what would fix it?
+
+**Answer:** replace four region-by-region spreadsheet forms with one validated flow built on a shared variable dictionary, measured by completion rate, field accuracy, drop-off by step and the share of submissions Ops must correct by hand.
+
+**Read in this order:** [BRD](docs/BRD.md), then the [as-is and to-be process maps](#as-is-process-fragmented-regional-onboarding), then [user stories](docs/user-stories.md), then the [KPI framework](docs/kpi-framework.md).
+
+---
+
 ## Why this case study
 
 Seller and developer onboarding is a common failure point for real-estate marketplaces: intake happens across distributed teams, form fields drift out of sync with each other, and the resulting messy data quietly degrades every downstream system that depends on it (in PropCo's case, a buyer-facing recommendation engine). This case study walks through how a business analyst would diagnose that problem and produce a concrete recommendation, using the standard BA toolkit: stakeholder interviews, process mapping, a variable dictionary, user stories, and a KPI framework, rather than jumping straight to a technical fix.
