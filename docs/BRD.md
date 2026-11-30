@@ -1,9 +1,9 @@
 # Business Requirements Document (BRD)
 
 **Project:** Seller & Developer Onboarding Redesign
-**Client (fictional):** PropCo — a fictional proptech company used solely as a teaching example for this case study
+**Client (fictional):** PropCo; a fictional proptech company used solely as a teaching example for this case study
 **Document owner:** Business Analyst (case study author)
-**Status:** Demonstration artifact — not a real client engagement
+**Status:** Demonstration artifact; not a real client engagement
 
 > **Note on this document:** PropCo, its people, its forms, and all data referenced below are entirely fictional. This BRD was written to demonstrate business analysis method (requirements gathering, process mapping, and recommendation writing) for a Data/Business Analyst portfolio. No real company, client, or individual is represented.
 
@@ -62,7 +62,7 @@ PropCo's leadership has asked for a business analysis engagement to diagnose the
 - Pricing, commercial, or contractual terms between PropCo and sellers/developers.
 - Buyer-side onboarding or buyer app redesign.
 - Marketing or lead-generation process changes upstream of first seller/developer contact.
-- Any real production data, systems, or named organizations — all data and artifacts in this repository are fictional.
+- Any real production data, systems, or named organizations; all data and artifacts in this repository are fictional.
 
 ---
 

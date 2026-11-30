@@ -1,6 +1,6 @@
-# Seller & Developer Onboarding Redesign — A Business Analysis Case Study
+# Seller & Developer Onboarding Redesign: A Business Analysis Case Study
 
-**This is a fictionalized demonstration of business analyst method — requirements → analysis → recommendation — built for a Data/Business Analyst portfolio. It is not a real client engagement.**
+**This is a fictionalized demonstration of business analyst method, requirements → analysis → recommendation, built as a portfolio piece. It is not a real client engagement.**
 
 All company names, stakeholders, forms, data, and figures in this repository are invented. The fictional company used throughout is **PropCo**, a made-up proptech marketplace. No real organization, client, or individual is represented or referenced.
 
@@ -8,22 +8,22 @@ All company names, stakeholders, forms, data, and figures in this repository are
 
 ## Why this case study
 
-Seller and developer onboarding is a common failure point for real-estate marketplaces: intake happens across distributed teams, form fields drift out of sync with each other, and the resulting messy data quietly degrades every downstream system that depends on it (in PropCo's case, a buyer-facing recommendation engine). This case study walks through how a business analyst would diagnose that problem and produce a concrete recommendation — using the standard BA toolkit: stakeholder interviews, process mapping, a variable dictionary, user stories, and a KPI framework — rather than jumping straight to a technical fix.
+Seller and developer onboarding is a common failure point for real-estate marketplaces: intake happens across distributed teams, form fields drift out of sync with each other, and the resulting messy data quietly degrades every downstream system that depends on it (in PropCo's case, a buyer-facing recommendation engine). This case study walks through how a business analyst would diagnose that problem and produce a concrete recommendation, using the standard BA toolkit: stakeholder interviews, process mapping, a variable dictionary, user stories, and a KPI framework, rather than jumping straight to a technical fix.
 
 ## What's in this repository
 
 | Document | What it covers |
 |---|---|
-| [`docs/BRD.md`](docs/BRD.md) | Business Requirements Document — problem statement, stakeholders, objectives, scope and out-of-scope. |
+| [`docs/BRD.md`](docs/BRD.md) | Business Requirements Document; problem statement, stakeholders, objectives, scope and out-of-scope. |
 | [`docs/process-maps/`](docs/process-maps/) | As-is and to-be process flows (Mermaid `.mmd` source), also embedded below. |
 | [`docs/user-stories.md`](docs/user-stories.md) | 12 user stories covering advisors, sellers/developers, Ops, Product, and leadership, each with acceptance criteria. |
 | [`docs/kpi-framework.md`](docs/kpi-framework.md) | The KPIs used to measure whether the redesign worked, and why each one was chosen. |
 
 ## Method: requirements → analysis → recommendation
 
-1. **Requirements** — [`docs/BRD.md`](docs/BRD.md) captures the problem statement and gathers stakeholder needs (Head of Sales, Product Manager, Onboarding Ops Lead, Sales Advisors, Sellers/Developers, Data & Analytics Lead) into a scoped set of objectives.
-2. **Analysis** — the as-is process map below shows where the current fragmented, region-by-region intake process breaks down (highlighted in red); [`docs/user-stories.md`](docs/user-stories.md) translates stakeholder needs into concrete, testable requirements.
-3. **Recommendation** — the to-be process map below shows the unified, validated onboarding flow this case study recommends; [`docs/kpi-framework.md`](docs/kpi-framework.md) defines how PropCo would know whether the recommendation actually worked.
+1. **Requirements**: [`docs/BRD.md`](docs/BRD.md) captures the problem statement and gathers stakeholder needs (Head of Sales, Product Manager, Onboarding Ops Lead, Sales Advisors, Sellers/Developers, Data & Analytics Lead) into a scoped set of objectives.
+2. **Analysis**: the as-is process map below shows where the current fragmented, region-by-region intake process breaks down (highlighted in red); [`docs/user-stories.md`](docs/user-stories.md) translates stakeholder needs into concrete, testable requirements.
+3. **Recommendation**: the to-be process map below shows the unified, validated onboarding flow this case study recommends; [`docs/kpi-framework.md`](docs/kpi-framework.md) defines how PropCo would know whether the recommendation actually worked.
 
 ---
 
@@ -59,7 +59,7 @@ Source: [`docs/process-maps/as-is.mmd`](docs/process-maps/as-is.mmd)
 
 ## To-be process: unified, validated onboarding
 
-A single onboarding form, backed by one shared variable dictionary, validates required fields inline and routes clean submissions straight into the shared system — sharply reducing manual re-keying and the resulting data-quality issues.
+A single onboarding form, backed by one shared variable dictionary, validates required fields inline and routes clean submissions straight into the shared system; sharply reducing manual re-keying and the resulting data-quality issues.
 
 ```mermaid
 flowchart TD
@@ -97,4 +97,4 @@ Based on the requirements gathered and the as-is/to-be gap shown above, this cas
 
 ## Disclaimer
 
-This repository is a fictional, self-contained portfolio artifact created to demonstrate business analysis method. PropCo does not exist. Any resemblance to a real company's specific processes, forms, or terminology is coincidental — no real employer, client, or project data is used or referenced anywhere in this repository.
+This repository is a fictional, self-contained portfolio artifact created to demonstrate business analysis method. PropCo does not exist. Any resemblance to a real company's specific processes, forms, or terminology is coincidental; no real employer, client, or project data is used or referenced anywhere in this repository.
